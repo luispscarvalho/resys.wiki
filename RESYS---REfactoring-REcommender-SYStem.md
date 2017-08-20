@@ -10,4 +10,4 @@ RESYS was developed in ECLIPSE. You may use other IDE instead, but we encourage 
 
 Protégé is not actually necessary for developing, but it can be handy to visualize the ontologies used/produced by RESYS.
 
- 
+RESYS relies on GRADLE to download and configure all dependencies (mainly, the OWL API and JENA). After importing RESYS into Eclipse's workspace it may be necessary to refresh GRADLE.  
