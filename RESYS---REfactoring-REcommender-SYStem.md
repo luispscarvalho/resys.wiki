@@ -2,6 +2,8 @@ RESYS is a Webservice-oriented Refactoring Recommender System. It was first desc
 
 It takes an ontology, ONTOlogy for Code smEll ANalysis (ONTOCEAN), produced by OCEAN (https://github.com/luispscarvalho/ocean) as input and outputs an instance of our Ontology for SOftware REfactoring (OSORE). After cloning this project you can access both ontologies under the "/web/ontos" directory.
 
+The directories used by RESYS to input/output ontologies/files are not hard-coded. The "config.properties" file can be edited to point to other directory paths.
+
 RESYS was developed in ECLIPSE. You may use other IDE instead, but we encourage the replication of our development environment:
 
 1. Eclipse Neon.1 (https://www.eclipse.org/neon/)
@@ -32,5 +34,6 @@ It recommends refactorings for an instance of ONTOCEAN placed in the "/web/ontos
 
 5. localhost:8080/resys/1.0/si/incidenceofrefactorings/{ocean}
 
-It produces a CSV file containing a timeline of refactorings recommended for an instance of ONTOCEAN. The name of the file/instance must be (re)placed in the "{ocean}" param. 
+It produces a CSV file containing a timeline of refactorings recommended for an instance of ONTOCEAN. The name of the file/instance must be (re)placed in the "{ocean}" param. The CSV file will be output to the "/web/ontos/output" directory.
+ 
 
