@@ -1,0 +1,5 @@
+RESYS is a Webservice-oriented Refactoring Recommender System. It was first described in the article: "An Approach for Semantically-Enriched Recommendation of Refactorings Based on the Incidence of Code Smells". 
+
+It takes an ontology, ONTOlogy for Code smEll ANalysis (ONTOCEAN), produced by OCEAN (https://github.com/luispscarvalho/ocean) as input and outputs an instance of our Ontology for SOftware REfactoring (OSORE). After cloning this project you can access both ontologies under the "/web/ontos" directory.
+
+ 
