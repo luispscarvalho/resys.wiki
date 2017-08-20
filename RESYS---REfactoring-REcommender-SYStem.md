@@ -8,4 +8,6 @@ RESYS was developed in ECLIPSE. You may use other IDE instead, but we encourage 
 2. Tomcat 9.0 (https://tomcat.apache.org/download-90.cgi)
 3. Protégé 5.0.0 (http://protege.stanford.edu/)
 
-Protégé is not actually necessary for developing RESYS, but 
+Protégé is not actually necessary for developing, but it can be handy to visualize the ontologies used/produced by RESYS.
+
+ 
